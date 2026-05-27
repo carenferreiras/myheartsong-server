@@ -17,7 +17,7 @@ export const onPreviewCompletedPubSub = onMessagePublished(
     const data = message.json;
     const orderId = data.orderId as string;
 
-    const PREVIEW_READY_TEMPLATE_ID = 1;
+    const PREVIEW_READY_TEMPLATE_ID = 5;
 
     const db = admin.firestore();
     const orderTracking = await db

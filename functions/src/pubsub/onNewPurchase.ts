@@ -15,7 +15,7 @@ export const onNewPurchase = onMessagePublished(
     const data = message.json;
     const orderId = data.orderId as string;
 
-    const PURCHASE_SUCCESS_TEMPLATE_ID = 2;
+    const PURCHASE_SUCCESS_TEMPLATE_ID = 4;
 
     const db = admin.firestore();
     const orderTracking = await db

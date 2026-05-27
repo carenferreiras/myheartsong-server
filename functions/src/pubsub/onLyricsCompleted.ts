@@ -14,7 +14,7 @@ export const onLyricsCompletedPubSub = onMessagePublished(
 
     const data = message.json;
 
-    const PREVIEW_READY_TEMPLATE_ID = 3;
+    const PREVIEW_READY_TEMPLATE_ID = 6;
 
     // const sendMessageText = whastapp.sendTransactionalMessage({
     //   number: `55${data.phone}`,
